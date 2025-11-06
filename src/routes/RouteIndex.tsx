@@ -23,6 +23,7 @@ import ArchivedChatPage from "@/pages/ArchiveChatPage";
 import CreateMenuPage from "@/pages/CreateMenuPage";
 import PublicPage from "@/pages/PublicPage";
 import CreateTablePage from "@/pages/CreateTablePage";
+import RoleManagementPage from "@/pages/RoleManagementPage";
 
 const RouterIndex = () => {
   return (
@@ -54,6 +55,7 @@ const RouterIndex = () => {
             <Route path="table" element={<TablePage />} />
             <Route path="create-table" element={<CreateTablePage />} />
             <Route path="customer" element={<CustomerPage />} />
+            <Route path="role" element={<RoleManagementPage />} />
             <Route path="chat" element={<ChatPage />} />
             <Route path="chat/archive" element={<ArchivedChatPage />} />
             <Route path="public" element={<PublicPage />} />

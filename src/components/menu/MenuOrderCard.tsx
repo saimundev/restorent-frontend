@@ -18,6 +18,10 @@ import CreateMenuCardHeader from "./create-menu/CreateMenuCardHeader";
 import { cn } from "@/lib/utils";
 import { useFormContext, useWatch } from "react-hook-form";
 import type { CreateMenuFormValues } from "@/schemas/CreateMenuSchema";
+import FastFoodClassicTemplate from "../common/menu-template/FastFoodClassicTemplate";
+import FastFoodModernTemplate from "../common/menu-template/FastFoodModernTemplate";
+import CafeCozyTemplate from "../common/menu-template/CafeCozyTemplate";
+import DessertDelightTemplate from "../common/menu-template/DessertCard";
 
 type MenuOrderCardProps = {
   from: "preview" | "editor";
@@ -156,6 +160,46 @@ const MenuOrderCard = ({ from }: MenuOrderCardProps) => {
       case "price-forward":
         return (
           <PriceForwardMenuTemplate
+            customColors={customColors}
+            menuSections={menuSections}
+            restaurantName={restaurantName}
+            tagline={tagline}
+          />
+        );
+
+      case "fastfood-classic":
+        return (
+          <FastFoodClassicTemplate
+            customColors={customColors}
+            menuSections={menuSections}
+            restaurantName={restaurantName}
+            tagline={tagline}
+          />
+        );
+
+      case "fastfood-modern":
+        return (
+          <FastFoodModernTemplate
+            customColors={customColors}
+            menuSections={menuSections}
+            restaurantName={restaurantName}
+            tagline={tagline}
+          />
+        );
+
+      case "cafe-cozy":
+        return (
+          <CafeCozyTemplate
+            customColors={customColors}
+            menuSections={menuSections}
+            restaurantName={restaurantName}
+            tagline={tagline}
+          />
+        );
+
+        case "dessert-delight":
+        return (
+          <DessertDelightTemplate
             customColors={customColors}
             menuSections={menuSections}
             restaurantName={restaurantName}

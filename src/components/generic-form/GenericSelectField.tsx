@@ -54,7 +54,7 @@ const GenericSelectField = <T extends FieldValues, V extends string>({
             >
               <SelectValue placeholder={placeholder} />
             </SelectTrigger>
-            <SelectContent className="w-full">
+            <SelectContent className="w-full" >
               {items.map((item) => (
                 <SelectItem key={item.value} value={item.value}>
                   {item.label}

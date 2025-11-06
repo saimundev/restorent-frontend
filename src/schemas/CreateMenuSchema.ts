@@ -1,4 +1,4 @@
-import { IMAGE_TYPE } from "@/constants/menuData";
+import { FONTS, IMAGE_TYPE, SIZE, WEIGHT } from "@/constants/menuData";
 import { z } from "zod";
 
 const sizeSchema = z.object({
@@ -50,9 +50,22 @@ const customizationSchema = z.object({
   itemSpacing: z.number().optional(),
   menuRounded: z.number().optional(),
   boxRounded: z.number().optional(),
-  imageRounded:z.enum(IMAGE_TYPE,{
-    error: "Expected image type to be one of: " + IMAGE_TYPE.join(", "),
-  })
+  imageRounded: z.number().optional(),
+  mainFontFamily: z.enum(FONTS).optional(),
+  mainFontSize: z.enum(SIZE).optional(),
+  mainFontWeight: z.enum(WEIGHT).optional(),
+  sectionFontFamily: z.enum(FONTS).optional(),
+  sectionFontSize: z.enum(SIZE).optional(),
+  sectionFontWeight: z.enum(WEIGHT).optional(),
+  itemFontFamily: z.enum(FONTS).optional(),
+  itemFontSize: z.enum(SIZE).optional(),
+  itemFontWeight: z.enum(WEIGHT).optional(),
+  descriptionFontFamily: z.enum(FONTS).optional(),
+  descriptionFontSize: z.enum(SIZE).optional(),
+  descriptionFontWeight: z.enum(WEIGHT).optional(),
+  priceFontFamily: z.enum(FONTS).optional(),
+  priceFontSize: z.enum(SIZE).optional(),
+  priceFontWeight: z.enum(WEIGHT).optional(),
 });
 
 const sectionSchema = z.object({

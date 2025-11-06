@@ -22,12 +22,12 @@ const MenuTemplateChooseModalContent = ({ applyTemplate }: any) => {
               <div className="aspect-video relative">
                 <img
                   src={template.preview || "/placeholder.svg"}
-                  alt={template.name}
+                  alt={template.menuName}
                   className="object-cover"
                 />
               </div>
               <div className="p-2 bg-white">
-                <h3 className="font-medium">{template.name}</h3>
+                <h3 className="font-medium">{template.menuName}</h3>
                 <p className="text-xs text-gray-500">{template.description}</p>
               </div>
               {selectedTemplate === template.id && (

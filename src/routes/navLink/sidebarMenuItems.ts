@@ -43,6 +43,11 @@ export const sidebarMenuItems = [
     url: "/admin/customer",
     icon: Users,
   },
+  {
+    title: "Role Management",
+    url: "/admin/role",
+    icon: Users,
+  },
   // {
   //   title: "Campaigns",
   //   url: "/admin/campaign",
